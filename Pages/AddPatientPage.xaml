@@ -27,8 +27,7 @@
             <RowDefinition/>
         </Grid.RowDefinitions>
         <Button Content="Назад"
-                Click="Back"
-                Style="{StaticResource BackButton}"/>
+                Click="Back"/>
 
         <Label Content="Добавление пациента"
                Grid.Row="1"
@@ -122,7 +121,9 @@
                 x:Name="birthdayTextBox"
                 Language="RU-ru"
                 DisplayDateStart="01.01.1900"
-                SelectedDate="{x:Static sys:DateTime.Now}">
+                SelectedDate="{x:Static sys:DateTime.Now}"
+                Style="{DynamicResource MaterialDesignDatePicker}"
+                Foreground="{DynamicResource MaterialDesign.Brush.Primary.Foreground}">
                 <DatePicker.Text>
                     <Binding Path="Birthday"
                              Mode="OneWayToSource">
@@ -154,19 +155,18 @@
                     </Binding>
                 </TextBox.Text>
             </TextBox>
-            <ItemsControl Foreground="Red"
+            <ItemsControl
                     FontSize="12"
                     ItemsSource="{Binding ElementName=phoneTextBox, Path=(Validation.Errors)}">
                 <ItemsControl.ItemTemplate>
                     <DataTemplate>
-                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        <TextBlock Background="{}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
                     </DataTemplate>
                 </ItemsControl.ItemTemplate>
             </ItemsControl>
         </StackPanel>
         <TextBlock Grid.Row="7"
-                   Grid.Column="0"
-                   Style="{StaticResource TextBlockKey}">
+                   Grid.Column="0">
             <Run Text="ID пациента:"/>
             <Run Text="{Binding ID}"/>
         </TextBlock>

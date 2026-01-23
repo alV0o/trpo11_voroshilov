@@ -28,7 +28,6 @@
         <Button Content="Назад"
                 Grid.Row="0"
                 Grid.Column="0"
-                Style="{StaticResource BackButton}"
                 Click="Back"/>
 
         <Label Grid.Row="1"

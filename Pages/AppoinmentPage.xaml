@@ -34,7 +34,6 @@
         <Button Content="Назад"
                 Grid.Column="0"
                 Grid.Row="0"
-                Style="{StaticResource BackButton}"
                 Click="Back"/>
 
         <TextBlock Grid.Row="1"
@@ -90,7 +89,8 @@
             <Label Content="{Binding FirstAppointment}"/>
             <ListView
                   ItemsSource="{Binding AppointmentStories}"
-                  SelectedItem="{Binding SelectedAppointment}">
+                  SelectedItem="{Binding SelectedAppointment}"
+                  ItemContainerStyle="{DynamicResource lvItem}">
                 <ListView.ItemTemplate>
                     <DataTemplate>
                         <StackPanel Orientation="Vertical">

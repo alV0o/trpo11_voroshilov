@@ -26,8 +26,7 @@
             <RowDefinition/>
         </Grid.RowDefinitions>
         <Button Content="Назад"
-                Click="Back"
-                Style="{StaticResource BackButton}"/>
+                Click="Back"/>
         <Label Content="Введите фамилию:"
                Grid.Row="1"
                Grid.Column="0"/>

@@ -13,8 +13,7 @@
                LastChildFill="False">
         <Button Content="Назад"
                 DockPanel.Dock="Top"
-                Click="Back"
-                Style="{StaticResource BackButton}"/>
+                Click="Back"/>
 
         <Grid x:Name="InfoDoctor"
               DockPanel.Dock="Top">
@@ -33,8 +32,7 @@
                    Grid.Row="1"
                    Grid.Column="0"/>
             <TextBlock Grid.Row="0"
-                       Grid.Column="1"
-                       Style="{StaticResource TextBlockKey}">
+                       Grid.Column="1">
                 <Run Text="{Binding Name}"/>
                 <Run Text="{Binding LastName}"/>
                 <Run Text="{Binding MiddleName}"/>
@@ -72,7 +70,8 @@
                       Grid.ColumnSpan="3"
                       Grid.Row="1"
                       ItemsSource="{Binding Patients}"
-                      SelectedItem="{Binding SelectedPatient}">
+                      SelectedItem="{Binding SelectedPatient}"
+                      ItemContainerStyle="{StaticResource lvItem}">
                 <ListView.ItemTemplate>
                     <DataTemplate>
                         <StackPanel Orientation="Vertical">

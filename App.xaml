@@ -9,20 +9,18 @@
             <ResourceDictionary.MergedDictionaries>
                 <materialDesign:BundledTheme BaseTheme="Light" PrimaryColor="DeepPurple" SecondaryColor="Lime" />
                 <ResourceDictionary Source="pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesign3.Defaults.xaml" />
-                <!--<ResourceDictionary Source="/Styles/UI/MenuItem.xaml"/>
                 <ResourceDictionary Source="/Styles/Theme/Default.xaml"/>
                 <ResourceDictionary Source="/Styles/UI/Label.xaml"/>
                 <ResourceDictionary Source="/Styles/UI/TextBlock.xaml"/>
-                <ResourceDictionary Source="/Styles/UI/TextBox.xaml"/>
-                <ResourceDictionary Source="/Styles/UI/Button.xaml"/>
-                <ResourceDictionary Source="/Styles/UI/BackButton.xaml"/>
                 <ResourceDictionary Source="/Styles/UI/RowDefinition.xaml"/>
                 <ResourceDictionary Source="/Styles/UI/WrapPanel.xaml"/>
                 <ResourceDictionary Source="/Styles/UI/ListView.xaml"/>
                 <ResourceDictionary Source="/Styles/UI/RowDefinitionNone.xaml"/>
                 <ResourceDictionary Source="/Styles/UI/AddButton.xaml"/>
                 <ResourceDictionary Source="/Styles/UI/DeleteButton.xaml"/>
-                <ResourceDictionary Source="/Styles/UI/Menu.xaml"/>-->
+                <ResourceDictionary Source="/Styles/UI/Menu.xaml"/>
+                <ResourceDictionary Source="/Styles/UI/TextBox.xaml"/>
+                <ResourceDictionary Source="/Styles/UI/MenuItem.xaml"/>
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>
     </Application.Resources>

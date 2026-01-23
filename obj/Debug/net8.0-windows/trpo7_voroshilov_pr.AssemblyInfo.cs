@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("trpo7_voroshilov_pr")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0bcd223fadd342bb5719f68d79be95321bd5f364")]
 [assembly: System.Reflection.AssemblyProductAttribute("trpo7_voroshilov_pr")]
 [assembly: System.Reflection.AssemblyTitleAttribute("trpo7_voroshilov_pr")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

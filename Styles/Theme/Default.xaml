@@ -2,18 +2,16 @@
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     <SolidColorBrush x:Key="BackgroundApp" Color="#F5FAFB"/>
     <SolidColorBrush x:Key="Panels" Color="#FFFFFF"/>
-    <SolidColorBrush x:Key="StatusBarColor" Color="LightGray"/>
     <SolidColorBrush x:Key="Titles" Color="#2E3B4E"/>
-    <SolidColorBrush x:Key="MouseOnAddBtn" Color="LightGreen"/>
-    <SolidColorBrush x:Key="MouseOnDeleteBtn" Color="IndianRed"/>
-    <SolidColorBrush x:Key="BorderColor" Color="#272727"/>
-    <SolidColorBrush x:Key="DefaultButtonColor" Color="#33B8B1"/>
-    <SolidColorBrush x:Key="MouseOnDefBtn" Color="#000"/>
-    <SolidColorBrush x:Key="PressedDefBtn" Color="AntiqueWhite"/>
-    <SolidColorBrush x:Key="AddButtonColor" Color="#256e00"/>
-    <SolidColorBrush x:Key="PressedDefBtn" Color="#184502"/>
+    <SolidColorBrush x:Key="MaterialDesign.Brush.Primary.Foreground" Color="#444B54"/>
+    <SolidColorBrush x:Key="MaterialDesign.Brush.Secondary.Foreground" Color="#6E7A89"/>
+    <SolidColorBrush x:Key="MaterialDesign.Brush.Primary" Color="#33B8B1"/>
+    <SolidColorBrush x:Key="MaterialDesign.Brush.Primary.Light" Color="#3A9AD9"/>
     <SolidColorBrush x:Key="DeleteButtonColor" Color="#E65A4F"/>
-    <SolidColorBrush x:Key="PressedDefBtn" Color="#4f0000"/>
-    <SolidColorBrush x:Key="MainTextColor" Color="#444B54"/>
-    <SolidColorBrush x:Key="MoreTextColor" Color="#6E7A89"/>
+    <SolidColorBrush x:Key="InputColor" Color="#F0F6F8"/>
+    <SolidColorBrush x:Key="Accent" Color="#3A9AD9"/>
+    <SolidColorBrush x:Key="ErrorValidation" Color="#FFE8E8"/>
+    <SolidColorBrush x:Key="ErrorValidationBackground" Color="#D93025"/>
+    <SolidColorBrush x:Key="BorderColor" Color="#3C4D55"/>
+    
 </ResourceDictionary>

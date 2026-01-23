@@ -1,8 +1,9 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-    <Style TargetType="TextBox">
-        <Setter Property="BorderBrush" Value="{DynamicResource BorderColor}"/>
-        <Setter Property="Background" Value="{DynamicResource BackgroundApp}"/>
-        <Setter Property="Foreground" Value="{DynamicResource MoreTextColor}"/>
+    <Style TargetType="TextBox"
+           BasedOn="{StaticResource MaterialDesignTextBoxBase}">
+        <Setter Property="Background" Value="{DynamicResource InputColor}"/>
+        <Setter Property="Foreground" Value="{DynamicResource MaterialDesign.Brush.Primary.Foreground}"/>
+        <Setter Property="BorderBrush" Value="{DynamicResource Accent}"/>
     </Style>
 </ResourceDictionary>

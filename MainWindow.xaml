@@ -10,9 +10,13 @@
         Language="ru-RU">
     <Grid>
         <Frame Name="MainFrame" NavigationUIVisibility="Hidden"/>
-        <Menu>
+        <Menu
+            Style="{DynamicResource MenuCustom}"
+            HorizontalAlignment="Right"
+            VerticalAlignment="Top">
             <MenuItem Header="Настройки">
-                <MenuItem Header="Сменить тему"
+                <MenuItem Style="{DynamicResource CustomMenuItem}"
+                          Header="Сменить тему"
                           Click="Menu"/>
             </MenuItem>
         </Menu>
