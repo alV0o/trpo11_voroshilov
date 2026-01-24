@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-D:\ProgrammingAll\3kurs\trpo11_voroshilov\obj\Debug\net8.0-windows\
+C:\Users\st310-08\Desktop\voroshilov\trpo11_voroshilov\obj\Debug\net8.0-windows\
 trpo7_voroshilov_pr
 none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
-D:\ProgrammingAll\3kurs\trpo11_voroshilov\App.xaml
-20943824889
-22-1896830490
+C:\Users\st310-08\Desktop\voroshilov\trpo11_voroshilov\App.xaml
+21-1200711185
+22701025028
 23-1408745281
-2011551544550
-MainWindow.xaml;Pages\AddPatientPage.xaml;Pages\AppoinmentPage.xaml;Pages\EditInfoPage.xaml;Pages\LoginPage.xaml;Pages\MainPage.xaml;Pages\RegistrationPage.xaml;Styles\Theme\DarkTheme.xaml;Styles\Theme\Default.xaml;Styles\UI\AddButton.xaml;Styles\UI\DeleteButton.xaml;Styles\UI\Label.xaml;Styles\UI\ListView.xaml;Styles\UI\Menu.xaml;Styles\UI\MenuItem.xaml;Styles\UI\RowDefinition.xaml;Styles\UI\RowDefinitionNone.xaml;Styles\UI\TextBlock.xaml;Styles\UI\TextBox.xaml;Styles\UI\WrapPanel.xaml;
+201-604988009
+MainWindow.xaml;Pages\AddPatientPage.xaml;Pages\AppoinmentPage.xaml;Pages\EditInfoPage.xaml;Pages\LoginPage.xaml;Pages\MainPage.xaml;Pages\RegistrationPage.xaml;Styles\Theme\DarkTheme.xaml;Styles\Theme\Default.xaml;Styles\UI\AddButton.xaml;Styles\UI\DeleteButton.xaml;Styles\UI\ErrorValid.xaml;Styles\UI\Label.xaml;Styles\UI\ListView.xaml;Styles\UI\Menu.xaml;Styles\UI\MenuItem.xaml;Styles\UI\RowDefinition.xaml;Styles\UI\RowDefinitionNone.xaml;Styles\UI\TextBlock.xaml;Styles\UI\TextBox.xaml;Styles\UI\WrapPanel.xaml;
 
-False
+True
 

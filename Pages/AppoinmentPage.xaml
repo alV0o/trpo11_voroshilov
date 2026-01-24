@@ -5,6 +5,7 @@
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:trpo7_voroshilov_pr.Pages"
       xmlns:converters="clr-namespace:trpo7_voroshilov_pr.Converters"
+      xmlns:m="http://materialdesigninxaml.net/winfx/xaml/themes"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="AppoinmentPage"
@@ -38,8 +39,7 @@
 
         <TextBlock Grid.Row="1"
                    Grid.ColumnSpan="2"
-                   Grid.Column="0"
-                   Style="{StaticResource TextBlockKey}">
+                   Grid.Column="0">
             <Run Text="ФИО Пациента:"/>
             <Run Text="{Binding Name}"/>
             <Run Text="{Binding LastName}"/>
@@ -47,8 +47,7 @@
         </TextBlock>
         <TextBlock Grid.Row="2"
                    Grid.Column="0"
-                   Grid.ColumnSpan="2"
-                   Style="{StaticResource TextBlockKey}">
+                   Grid.ColumnSpan="2">
             <Run Text="Дата рождения:"/>
             <Run Text="{Binding Birthday, StringFormat={}{0:dd.MM.yyyy}}"/>
             <Run Text="Возраст: "/>
@@ -57,21 +56,25 @@
         </TextBlock>
         <TextBlock Grid.Row="3"
                    Grid.Column="0"
-                   Grid.ColumnSpan="2"
-                   Style="{StaticResource TextBlockKey}">
+                   Grid.ColumnSpan="2">
             <Run Text="Телефон:"/>
             <Run Text="{Binding PhoneNumber, StringFormat={}{0:# (###) ### ## ##}}"/>
         </TextBlock>
         <Label Grid.Row="4"
                Grid.Column="0"
                Content="Диагноз:"/>
-        <TextBox Grid.Row="4"
+        <TextBox
+            m:ValidationAssist.Background="{DynamicResource ErrorValidationBackground}"            
+m:HintAssist.Hint="diagnosis"
+                Grid.Row="4"
                  Grid.Column="1"
                  Text="{Binding Diagnosis}"/>
         <Label Grid.Row="5"
                Grid.Column="0"
                Content="Рекомендации:"/>
-        <TextBox Grid.Row="5"
+        <TextBox m:ValidationAssist.Background="{DynamicResource ErrorValidationBackground}"            
+m:HintAssist.Hint="recomendations"
+                 Grid.Row="5"
                  Grid.Column="1"
                  Text="{Binding Recomendations}"/>
 

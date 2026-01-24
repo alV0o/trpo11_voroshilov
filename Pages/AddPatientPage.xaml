@@ -6,6 +6,7 @@
       xmlns:local="clr-namespace:trpo7_voroshilov_pr.Pages"
       xmlns:validators="clr-namespace:trpo7_voroshilov_pr.Validators"
       xmlns:sys="clr-namespace:System;assembly=mscorlib"
+      xmlns:m="http://materialdesigninxaml.net/winfx/xaml/themes"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="500"
       Title="AddPatient"
@@ -52,6 +53,8 @@
         <StackPanel Grid.Row="2"
                     Grid.Column="1">
             <TextBox
+                m:ValidationAssist.Background="{DynamicResource ErrorValidationBackground}"            
+m:HintAssist.Hint="name"
                  x:Name="nameTextBox">
                 <TextBox.Text>
                     <Binding Path="Name">
@@ -61,19 +64,12 @@
                     </Binding>
                 </TextBox.Text>
             </TextBox>
-            <ItemsControl Foreground="Red"
-                    FontSize="12"
-                    ItemsSource="{Binding ElementName=nameTextBox, Path=(Validation.Errors)}">
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate>
-                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
         </StackPanel>
         <StackPanel Grid.Row="3"
             Grid.Column="1">
             <TextBox
+                m:ValidationAssist.Background="{DynamicResource ErrorValidationBackground}"            
+m:HintAssist.Hint="lastname"
                 x:Name="lastnameTextBox">
                 <TextBox.Text>
                     <Binding Path="LastName">
@@ -83,19 +79,12 @@
                     </Binding>
                 </TextBox.Text>
             </TextBox>
-            <ItemsControl Foreground="Red"
-                FontSize="12"
-                ItemsSource="{Binding ElementName=lastnameTextBox, Path=(Validation.Errors)}">
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate>
-                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
         </StackPanel>
         <StackPanel Grid.Row="4"
                 Grid.Column="1">
             <TextBox
+                m:ValidationAssist.Background="{DynamicResource ErrorValidationBackground}"            
+                m:HintAssist.Hint="middle"
                 x:Name="middlenameTextBox">
                 <TextBox.Text>
                     <Binding Path="MiddleName">
@@ -105,19 +94,13 @@
                     </Binding>
                 </TextBox.Text>
             </TextBox>
-            <ItemsControl Foreground="Red"
-                FontSize="12"
-                ItemsSource="{Binding ElementName=middlenameTextBox, Path=(Validation.Errors)}">
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate>
-                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
         </StackPanel>
         <StackPanel Grid.Row="5"
                 Grid.Column="1">
             <DatePicker
+                m:ValidationAssist.Background="{DynamicResource ErrorValidationBackground}"            
+m:HintAssist.Hint="date"
+                
                 x:Name="birthdayTextBox"
                 Language="RU-ru"
                 DisplayDateStart="01.01.1900"
@@ -133,19 +116,12 @@
                     </Binding>
                 </DatePicker.Text>
             </DatePicker>
-            <ItemsControl Foreground="Red"
-                FontSize="12"
-                ItemsSource="{Binding ElementName=birthdayTextBox, Path=(Validation.Errors)}">
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate>
-                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
         </StackPanel>
         <StackPanel Grid.Row="6"
                     Grid.Column="1">
             <TextBox
+                m:ValidationAssist.Background="{DynamicResource ErrorValidationBackground}"            
+                m:HintAssist.Hint="phone"
                 x:Name="phoneTextBox">
                 <TextBox.Text>
                     <Binding Path="PhoneNumber">
@@ -155,15 +131,6 @@
                     </Binding>
                 </TextBox.Text>
             </TextBox>
-            <ItemsControl
-                    FontSize="12"
-                    ItemsSource="{Binding ElementName=phoneTextBox, Path=(Validation.Errors)}">
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate>
-                        <TextBlock Background="{}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
         </StackPanel>
         <TextBlock Grid.Row="7"
                    Grid.Column="0">
